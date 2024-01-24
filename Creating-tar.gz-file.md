@@ -1,6 +1,6 @@
 When creating and uploading tar.gz file to S3 bucket, follow the instruction here.
 
-1. Creating tar.gz file performed on linux machine, and use aws cli to upload the file to S3 bucket.
+1. Creating tar.gz file is performed on linux machine, and use aws cli to upload the file to S3 bucket.
 2. Command to create tar.gz file
 ```tar -czvf AWI_03W_113060_003.tar.gz AWI_03W_113060_003```
 3. Upload to S3 bucket. Replace destination location appropriately.
